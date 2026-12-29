@@ -14,8 +14,8 @@ from telegram.ext import (Application, ApplicationHandlerStop,
                           CallbackQueryHandler, CommandHandler, ContextTypes,
                           MessageHandler, TypeHandler, filters)
 
-BOT_TOKEN = "8760318948:AAGe8pgqqY5j_9A0STCS78nblo3lY4FO1QQ"
-ADMIN_ID = 7869514350
+BOT_TOKEN = ""
+ADMIN_ID = 123456789
 SUPPORT_USERNAME = "YourSupportUsername"  # অ্যাডমিন প্যানেল থেকেও বদলানো যাবে
 TEST_MODE = True  # True = Demo unlock
 MINI_APP_URL = ""  # এই বটের পাবলিক HTTPS ঠিকানা
